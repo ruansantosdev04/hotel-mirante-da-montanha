@@ -1,14 +1,8 @@
-<img width="3600" height="1712" alt="capa (5)" src="https://github.com/user-attachments/assets/db6f9add-b131-4459-ae83-97781ccf7acb" />
-﻿<img width="3000" height="1418" alt="modulos" src="https://github.com/user-attachments/assets/f7511f5b-e4cc-46a1-9092-531729f1a3dc" />
-
- [descricoes (6).md](https://github.com/user-attachments/files/35894682/descricoes.6.md)
-
-```markdown
 # Hotel Mirante da Montanha 🏔️
 
 Sistema de gestão de um hotel fictício, feito em **Kotlin**, que roda no terminal. Depois do login, o funcionário acessa um menu com os serviços do hotel: reserva de quartos, cadastro de hóspedes, organização de eventos, orçamentos de ar-condicionado, abastecimento da frota e relatórios.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/db6f9add-b131-4459-ae83-97781ccf7acb)
 
 ## 🧩 Módulos
 
@@ -22,7 +16,7 @@ Sistema de gestão de um hotel fictício, feito em **Kotlin**, que roda no termi
 | **Abastecimento** | Diz se compensa álcool ou gasolina (regra dos 70%) em dois postos e qual sai mais barato para um tanque de 42 L |
 | **Relatórios** | Ocupação, hóspedes, eventos e receitas *(em desenvolvimento)* |
 
-![Módulos](./docs/modulos.png)
+![Módulos](https://github.com/user-attachments/assets/f7511f5b-e4cc-46a1-9092-531729f1a3dc)
 
 ## 🛠️ Tecnologias
 
@@ -43,39 +37,8 @@ Abra a pasta no IntelliJ IDEA e execute a função `main` do arquivo `Hotel.kt`.
     ├── ArCondicionado.kt
     ├── AbastecimentoDeAutomoveis.kt
     └── Relatorio.kt
-```
 
----
-
-**Hotel Mirante da Montanha — Sistema de gestão em Kotlin**
-
-Sistema de terminal que simula a rotina administrativa de um hotel. Depois do login, um menu dá acesso a seis módulos: reserva de quartos com cálculo por categoria e taxa de serviço, cadastro de hóspedes com busca exata, busca por prefixo e ordenação alfabética, planejamento de eventos com escolha de auditório, equipe de garçons e buffet, comparação de orçamentos de ar-condicionado, escolha do combustível mais barato para a frota e relatórios operacionais. Cada módulo fica no seu próprio arquivo e usa data classes para representar reservas, hóspedes, eventos e orçamentos, guardados em listas na memória.
-
-**Stack:** Kotlin · JVM · Data classes · Coleções
-
----
-
-Mais um projeto em Kotlin! 🏔️
-
-Desenvolvi o sistema do "Hotel Mirante da Montanha", um hotel fictício, que roda no terminal e cuida da rotina administrativa:
-
-🛏️ Reservas com cálculo por categoria de quarto e taxa de serviço
-👥 Cadastro de hóspedes com busca e listagem em ordem alfabética
-🎉 Planejamento de eventos: auditório, garçons e buffet calculados automaticamente
-❄️ Comparação de orçamentos de ar-condicionado
-⛽ Álcool ou gasolina? O sistema calcula qual compensa
-
-Foi um ótimo exercício de data classes, listas e regras de negócio em Kotlin.
-
-Código no GitHub: github.com/ruansantosdev04/hotel-mirante-da-montanha
-
-#Kotlin #Programacao #Backend #Estudos #DesenvolvimentoDeSoftware
-
----
-
-Sistema de gestão de hotel em Kotlin para terminal: reservas, hóspedes, eventos, orçamentos e abastecimento da frota.
-
----
+## 💬 Sobre o projeto
 
 Esse projeto é o sistema de um hotel fictício, o Mirante da Montanha. A ideia foi pensar no dia a dia de quem trabalha na recepção e na administração e transformar cada tarefa num módulo do programa. Ao abrir, o sistema pede usuário e senha. Depois aparece um menu com tudo o que dá para fazer.
 
@@ -98,4 +61,3 @@ O módulo de relatórios ainda está em construção. A ideia é juntar tudo num
 - **Regras de negócio e cálculos:** fator de preço por categoria de quarto, taxa de serviço, quantidade de garçons (um a cada 12 convidados mais um reforço pela duração), consumo de café, água e salgados por convidado, desconto por quantidade mínima de aparelhos e a regra de que o álcool só compensa se custar até 70% da gasolina. Os valores aparecem formatados com duas casas decimais (`"%.2f".format(...)`).
 
 - **java.time:** no cadastro de hóspedes, guardo a data e a hora com `LocalDateTime.now()` e mostro no formato brasileiro com `DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm")`.
-
